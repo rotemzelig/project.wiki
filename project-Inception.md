@@ -6,4 +6,4 @@
 
 בתקופה זו העמותה מספקת לכל בעלת עסק ייעוץ עסקי וחשיפת העסק שלהן לתושבי הסביבה
 
-![UseCase](https://user-images.githubusercontent.com/50362422/57300787-2fe47f80-70e0-11e9-9326-554ba0164344.jpeg)
+![UseCase2](https://user-images.githubusercontent.com/50362422/57300989-9d90ab80-70e0-11e9-8b9b-f8ad9ccabe1b.jpeg)
