@@ -1,1 +1,1 @@
-Welcome to the project wiki!
+Welcome to the "karov la bait" wiki project!
