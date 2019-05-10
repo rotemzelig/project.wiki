@@ -10,11 +10,11 @@
  
 בתקופה זו, כל בעלת עסק תלמד איך למנף את עצמה ואת העסק שלה, בצורה הטובה ביותר עם הכלים והליווי הדרוש.
 
-Use Case Table
+### Use Case Table
 
 
 ![usecaseANDdescription](https://user-images.githubusercontent.com/50362422/57305349-94580c80-70e9-11e9-8398-342299eaf0b0.jpeg)
 
-Use Case Diagram
+### Use Case Diagram
 
 ![UseCase2](https://user-images.githubusercontent.com/50362422/57300989-9d90ab80-70e0-11e9-8b9b-f8ad9ccabe1b.jpeg)
