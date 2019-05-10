@@ -3,5 +3,6 @@
 
 Class Diagram
 
-[uml2.pdf](https://github.com/rotemzelig/project/files/3166438/uml2.pdf)
+![UML](https://user-images.githubusercontent.com/50362422/57527512-91069000-7338-11e9-95ac-f44d60740d49.jpeg)
+
 
