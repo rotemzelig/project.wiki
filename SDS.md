@@ -7,7 +7,7 @@
 
 ### Risk Management
 
-![RISKS2](https://user-images.githubusercontent.com/50362422/57529077-af6e8a80-733c-11e9-919c-fd1d500ee772.jpeg)
+![RISKS](https://user-images.githubusercontent.com/50362422/57529399-784ca900-733d-11e9-9556-5e4aea29557b.jpeg)
 
 
 
