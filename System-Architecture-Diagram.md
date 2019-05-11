@@ -1,1 +1,1 @@
-![](https://www.google.co.il/search?biw=1280&bih=578&tbm=isch&sa=1&ei=G6nWXMfvLNuR1fAPh5SUkA4&q=Architecture+Diagrams+for+angular+7+and+firebase&oq=Architecture+Diagrams+for+angular+7+and+firebase&gs_l=img.3...39392.39392..39659...0.0..0.0.0.......1....1..gws-wiz-img.sm4_DvMakMo#imgrc=iNbkyetvnZob6M:)
+firebase
