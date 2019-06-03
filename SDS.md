@@ -22,7 +22,5 @@ This document will describe in detail the software architecture and design of ou
 ![RiskTable](https://user-images.githubusercontent.com/50364233/58804428-84fdad80-861a-11e9-8be0-9103cd4baeee.png)
 
 
-### UseCase Table
-
 ![SDS](https://user-images.githubusercontent.com/50362422/57320796-68984f00-7108-11e9-9eaa-2b3474081378.jpeg)
 
