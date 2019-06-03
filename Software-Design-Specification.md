@@ -18,7 +18,8 @@ This document will describe in detail the software architecture and design of ou
 
 
 ### Use Case Diagram
-![USE case](https://user-images.githubusercontent.com/50364233/58801804-4107aa00-8614-11e9-9fc5-86048e0ebe1f.png)
+![USE case](https://user-images.githubusercontent.com/50364233/58833140-168c1000-8659-11e9-8d20-5939f2736bb6.png)
+
 
 
 ### Use Case Table
