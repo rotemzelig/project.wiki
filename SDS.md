@@ -17,6 +17,12 @@ This document will describe in detail the software architecture and design of ou
 
 
 
+### Use Case Diagram
+
+![USE case](https://user-images.githubusercontent.com/50364233/58801804-4107aa00-8614-11e9-9fc5-86048e0ebe1f.png)
+
+
+
 ### Risk Management
 
 ![RiskTable](https://user-images.githubusercontent.com/50364233/58804428-84fdad80-861a-11e9-8be0-9103cd4baeee.png)
