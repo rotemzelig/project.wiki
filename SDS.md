@@ -14,9 +14,6 @@ This document will describe in detail the software architecture and design of ou
 - Assure the software design modularity.
 - Order the application structure to simplify the code that would be written.
 
-### Class Diagram
-
-![UML](https://user-images.githubusercontent.com/50362422/57527512-91069000-7338-11e9-95ac-f44d60740d49.jpeg)
 
 ### Risk Management
 
