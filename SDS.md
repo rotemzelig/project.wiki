@@ -19,7 +19,7 @@ This document will describe in detail the software architecture and design of ou
 
 ### Risk Management
 
-![Risk Table](https://user-images.githubusercontent.com/50364233/58801949-a360aa80-8614-11e9-8a6c-a9448858cfe0.jpeg)
+![Risk Table](https://user-images.githubusercontent.com/50364233/58802848-d60ba280-8616-11e9-8435-57d522142c2a.jpeg)
 
 
 ### UseCase Table
