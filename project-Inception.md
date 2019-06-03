@@ -19,7 +19,7 @@ We will create a website for the organization to publish any business owner in t
 
 ### Use Case Diagram
 
-![UseCase2](https://user-images.githubusercontent.com/50362422/57300989-9d90ab80-70e0-11e9-8b9b-f8ad9ccabe1b.jpeg)
+![USE case](https://user-images.githubusercontent.com/50364233/58801804-4107aa00-8614-11e9-9fc5-86048e0ebe1f.png)
 
 
 
