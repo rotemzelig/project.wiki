@@ -9,17 +9,3 @@ During this time, each business owner will learn how to leverage herself and her
 
 We will create a website for the organization to publish any business owner in this organization, which will contain personal information about the business, way to contact , business services  and product catalog
 
-
-
-### Use Case Table
-
-
-![usecase22](https://user-images.githubusercontent.com/50362422/57531038-3de50b00-7341-11e9-84bc-49016c8ffd40.jpeg)
-
-
-### Use Case Diagram
-
-![USE case](https://user-images.githubusercontent.com/50364233/58801804-4107aa00-8614-11e9-9fc5-86048e0ebe1f.png)
-
-
-
